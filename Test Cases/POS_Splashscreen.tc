@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>POS_Splashscreen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e6293689-2a0d-47b5-8318-5621f7787c17</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1a39b9e5-e2d7-4444-946a-a5c2d04cdd49</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>1a39b9e5-e2d7-4444-946a-a5c2d04cdd49</id>
+      <masked>false</masked>
+      <name>userAction</name>
+   </variable>
+</TestCaseEntity>

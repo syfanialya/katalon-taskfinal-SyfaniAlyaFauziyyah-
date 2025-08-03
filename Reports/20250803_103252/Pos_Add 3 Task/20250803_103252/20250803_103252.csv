@@ -1,0 +1,38 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Pos_Add 3 Task,,,,03-08-2025 10:32:56,03-08-2025 10:37:02,4m - 5.924s,FAILED
+,,,,,,,
+Test Cases/POS_Splashscreen,,,,03-08-2025 10:32:56,03-08-2025 10:33:55,58.486s,PASSED
+"DATA BINDING - {""(Default) userA..."":""""}",,,,,,,
+"callTestCase(findTestCase(""Block/Open App""), [:], STOP_ON_FAILURE)",,,,03-08-2025 10:32:57,03-08-2025 10:33:37,40.206s,PASSED
+"verifyElementText(findTestObject(""Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up""), ""Todo"")",,,,03-08-2025 10:33:37,03-08-2025 10:33:41,3.339s,PASSED
+"verifyElementText(findTestObject(""Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version""), ""This app was built for an older version of Android. It might not work properly and doesn't include the latest security and privacy protections. Check for an update, or contact the app's developer."")",,,,03-08-2025 10:33:41,03-08-2025 10:33:41,0.263s,PASSED
+"tap(findTestObject(""Object Repository/PopUp Page/Pop Up Version/Btn - OK""), 0)",,,,03-08-2025 10:33:41,03-08-2025 10:33:41,0.296s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1""), 0)",,,,03-08-2025 10:33:41,03-08-2025 10:33:42,0.744s,PASSED
+"verifyElementText(findTestObject(""Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task""), ""Create task and Modify, 
+Add reminder and Specify 
+category of Task."")",,,,03-08-2025 10:33:42,03-08-2025 10:33:42,0.279s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1""), 0)",,,,03-08-2025 10:33:42,03-08-2025 10:33:42,0.261s,PASSED
+Action = userAction,,,,03-08-2025 10:33:42,03-08-2025 10:33:42,0.003s,PASSED
+switch (Action),,,,03-08-2025 10:33:42,03-08-2025 10:33:52,9.893s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/TextView - Todo Homepage""), 0)",,,,03-08-2025 10:33:52,03-08-2025 10:33:54,1.737s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/Btn Menu""), 0)",,,,03-08-2025 10:33:54,03-08-2025 10:33:54,0.280s,PASSED
+"verifyElementText(findTestObject(""Homepage/TextView - No task to show""), ""No task to show"")",,,,03-08-2025 10:33:54,03-08-2025 10:33:55,0.309s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/Btn Plus Add Task""), 0)",,,,03-08-2025 10:33:55,03-08-2025 10:33:55,0.262s,PASSED
+,,,,,,,
+Test Cases/POS_Add 3 Task,,,,03-08-2025 10:33:55,03-08-2025 10:34:57,1m - 2.269s,FAILED
+"DATA BINDING - {""title_task"":""Study"",""criteria_comple..."":""All Homework Done"",""category"":""Personal""}",,,,,,,
+"tap(findTestObject(""Homepage/Btn - Add Task""), 0)",,,,03-08-2025 10:33:55,03-08-2025 10:33:56,0.369s,PASSED
+"TaskData = findTestData(""Data Files/Data Test"")",,,,03-08-2025 10:33:56,03-08-2025 10:33:57,1.018s,PASSED
+"for ([i = 1, i <= TaskData.getRowNumbers(), (i++)])",,,,03-08-2025 10:33:57,03-08-2025 10:34:57,1m - 0.549s,FAILED
+,,,,,,,
+Test Cases/POS_Add 3 Task,,,,03-08-2025 10:34:57,03-08-2025 10:35:59,1m - 1.222s,FAILED
+"DATA BINDING - {""title_task"":""Go to Bank"",""criteria_comple..."":""Card Replacement"",""category"":""Banking""}",,,,,,,
+"tap(findTestObject(""Homepage/Btn - Add Task""), 0)",,,,03-08-2025 10:34:57,03-08-2025 10:34:58,0.832s,PASSED
+"TaskData = findTestData(""Data Files/Data Test"")",,,,03-08-2025 10:34:58,03-08-2025 10:34:58,0.068s,PASSED
+"for ([i = 1, i <= TaskData.getRowNumbers(), (i++)])",,,,03-08-2025 10:34:58,03-08-2025 10:35:59,1m - 0.293s,FAILED
+,,,,,,,
+Test Cases/POS_Add 3 Task,,,,03-08-2025 10:35:59,03-08-2025 10:36:59,1m - 0.658s,FAILED
+"DATA BINDING - {""title_task"":""Grocery"",""criteria_comple..."":""All Done"",""category"":""Shopping""}",,,,,,,
+"tap(findTestObject(""Homepage/Btn - Add Task""), 0)",,,,03-08-2025 10:35:59,03-08-2025 10:35:59,0.289s,PASSED
+"TaskData = findTestData(""Data Files/Data Test"")",,,,03-08-2025 10:35:59,03-08-2025 10:35:59,0.029s,PASSED
+"for ([i = 1, i <= TaskData.getRowNumbers(), (i++)])",,,,03-08-2025 10:35:59,03-08-2025 10:36:59,1m - 0.310s,FAILED

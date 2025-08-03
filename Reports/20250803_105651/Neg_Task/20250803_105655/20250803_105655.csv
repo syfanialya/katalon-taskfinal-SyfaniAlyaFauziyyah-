@@ -1,0 +1,33 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Neg_Task,,,,03-08-2025 10:58:59,03-08-2025 10:59:58,58.550s,PASSED
+,,,,,,,
+Test Cases/POS_Splashscreen,,,,03-08-2025 10:59:00,03-08-2025 10:59:48,47.955s,PASSED
+"DATA BINDING - {""(Default) userA..."":""""}",,,,,,,
+"callTestCase(findTestCase(""Block/Open App""), [:], STOP_ON_FAILURE)",,,,03-08-2025 10:59:00,03-08-2025 10:59:27,26.595s,PASSED
+"verifyElementText(findTestObject(""Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up""), ""Todo"")",,,,03-08-2025 10:59:27,03-08-2025 10:59:29,1.955s,PASSED
+"verifyElementText(findTestObject(""Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version""), ""This app was built for an older version of Android. It might not work properly and doesn't include the latest security and privacy protections. Check for an update, or contact the app's developer."")",,,,03-08-2025 10:59:29,03-08-2025 10:59:29,0.428s,PASSED
+"tap(findTestObject(""Object Repository/PopUp Page/Pop Up Version/Btn - OK""), 0)",,,,03-08-2025 10:59:29,03-08-2025 10:59:30,1.090s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1""), 0)",,,,03-08-2025 10:59:30,03-08-2025 10:59:31,0.836s,PASSED
+"verifyElementText(findTestObject(""Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task""), ""Create task and Modify, 
+Add reminder and Specify 
+category of Task."")",,,,03-08-2025 10:59:31,03-08-2025 10:59:32,0.384s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1""), 0)",,,,03-08-2025 10:59:32,03-08-2025 10:59:33,0.816s,PASSED
+Action = userAction,,,,03-08-2025 10:59:33,03-08-2025 10:59:33,0.003s,PASSED
+switch (Action),,,,03-08-2025 10:59:33,03-08-2025 10:59:44,11.848s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/TextView - Todo Homepage""), 0)",,,,03-08-2025 10:59:44,03-08-2025 10:59:46,1.701s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/Btn Menu""), 0)",,,,03-08-2025 10:59:46,03-08-2025 10:59:46,0.380s,PASSED
+"verifyElementText(findTestObject(""Homepage/TextView - No task to show""), ""No task to show"")",,,,03-08-2025 10:59:46,03-08-2025 10:59:47,0.858s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/Btn Plus Add Task""), 0)",,,,03-08-2025 10:59:47,03-08-2025 10:59:48,0.390s,PASSED
+,,,,,,,
+Test Cases/NEG_Add Task,,,,03-08-2025 10:59:48,03-08-2025 10:59:54,6.686s,PASSED
+"tap(findTestObject(""Homepage/Btn - Add Task""), 0)",,,,03-08-2025 10:59:48,03-08-2025 10:59:48,0.432s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Task Page/TextView - Add Task""), 0)",,,,03-08-2025 10:59:48,03-08-2025 10:59:50,1.487s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Task Page/TextView - Task Title""), 0)",,,,03-08-2025 10:59:50,03-08-2025 10:59:50,0.435s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Task Page/TextView - What is to be done""), 0)",,,,03-08-2025 10:59:50,03-08-2025 10:59:51,0.481s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Task Page/TextView - Set reminder date and time (optional)""), 0)",,,,03-08-2025 10:59:51,03-08-2025 10:59:52,1.066s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Task Page/TextView - Add to category""), 0)",,,,03-08-2025 10:59:52,03-08-2025 10:59:53,0.856s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Task Page/Save Task""), 0)",,,,03-08-2025 10:59:53,03-08-2025 10:59:53,0.852s,PASSED
+"tap(findTestObject(""Object Repository/Task Page/Save Task""), 0)",,,,03-08-2025 10:59:53,03-08-2025 10:59:54,0.983s,PASSED
+,,,,,,,
+Test Cases/Block/Close Apk,,,,03-08-2025 10:59:54,03-08-2025 10:59:58,3.189s,PASSED
+closeApplication(),,,,03-08-2025 10:59:55,03-08-2025 10:59:58,3.086s,PASSED

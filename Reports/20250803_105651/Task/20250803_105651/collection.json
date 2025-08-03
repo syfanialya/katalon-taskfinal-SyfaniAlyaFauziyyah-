@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/Task",
+  "name": "Task",
+  "reportFolder": "C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_105651\\Task\\20250803_105651",
+  "startTime": 1754193417424,
+  "endTime": 1754193598647,
+  "totalPassedTestCases": "7",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "1",
+  "totalTestCases": "8",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

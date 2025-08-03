@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>POS_Add Task</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>02135939-eaf9-4683-8a87-b3037253e1e0</testCaseGuid>
+   <variable>
+      <defaultValue>'Go to Bank'</defaultValue>
+      <description></description>
+      <id>d83b5824-167f-483f-a67d-fcacae822e16</id>
+      <masked>false</masked>
+      <name>title_task</name>
+   </variable>
+   <variable>
+      <defaultValue>'CIF Maintenance'</defaultValue>
+      <description></description>
+      <id>c608fef8-cd1a-43c5-9367-5606473814be</id>
+      <masked>false</masked>
+      <name>criteria_completed</name>
+   </variable>
+   <variable>
+      <defaultValue>'Banking'</defaultValue>
+      <description></description>
+      <id>dfb6b36d-956b-48ca-8464-849b20ca2a2e</id>
+      <masked>false</masked>
+      <name>category</name>
+   </variable>
+</TestCaseEntity>

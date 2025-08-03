@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Neg_Task" time="58.534" tests="3" failures="0" errors="0">
+   <testsuite name="Neg_Task" tests="3" failures="0" errors="0" time="58.534" skipped="0" timestamp="2025-08-03T03:58:59.594Z" hostname="syfan - Syfani_Alya" id="Test Suites/Neg_Task">
+      <properties>
+         <property name="deviceName" value="samsung SM-A528B (Android 14)"/>
+         <property name="devicePlatform" value="Android"/>
+         <property name="logFolder" value="C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_105651\\Neg_Task\\20250803_105655"/>
+         <property name="logFiles" value="C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_105651\\Neg_Task\\20250803_105655\\appium.log, C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_105651\\Neg_Task\\20250803_105655\\appium_error.log, C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_105651\\Neg_Task\\20250803_105655\\console0.log, C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_105651\\Neg_Task\\20250803_105655\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="syfan - Syfani_Alya"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="appiumServerStatus" value="{&quot;value&quot;:{&quot;ready&quot;:true,&quot;message&quot;:&quot;The server is ready to accept new connections&quot;,&quot;build&quot;:{&quot;version&quot;:&quot;2.11.3&quot;}}}"/>
+         <property name="katalonVersion" value="10.2.3.0"/>
+         <property name="deviceOS" value="Android"/>
+         <property name="appiumVersion" value="2.11.3"/>
+         <property name="userFullName" value="Syfani Alya Fauziyyah"/>
+         <property name="deviceId" value="RRCT401RM5H"/>
+         <property name="deviceName" value="samsung SM-A528B (Android 14)"/>
+         <property name="deviceOSVersion" value="14"/>
+         <property name="deviceModel" value="SM-A528B"/>
+         <property name="hostAddress" value="192.168.83.217"/>
+         <property name="projectName" value="To Do App"/>
+         <property name="deviceManufacturer" value="samsung"/>
+      </properties>
+      <testcase name="Test Cases/POS_Splashscreen" time="47.955" classname="Test Cases/POS_Splashscreen" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) userA...":""}]]></property>
+         </properties>
+         <system-out><![CDATA[03-08-2025T10:59:00 - [TEST_CASE][PASSED] - Test Cases/POS_Splashscreen: Test Cases/POS_Splashscreen
+
+03-08-2025T10:59:00 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Block/Open App"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Block/Open App' successfully
+
+03-08-2025T10:59:01 - [TEST_CASE][PASSED] - Test Cases/Block/Open App: Test Cases/Block/Open App
+
+03-08-2025T10:59:01 - [TEST_STEP][PASSED] - startApplication("C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk", true): Started application: 'C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk'
+
+03-08-2025T10:59:01 - [MESSAGE][INFO] - Starting application: 'C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk'
+
+03-08-2025T10:59:01 - [MESSAGE][INFO] - Detected NodeJS location: "C:\Program Files\nodejs\node.exe"
+
+03-08-2025T10:59:11 - [MESSAGE][INFO] - PATH: C:\Program Files\nodejs;
+
+03-08-2025T10:59:11 - [MESSAGE][INFO] - APPIUM_HOME: C:\Users\syfan\.appium
+
+03-08-2025T10:59:11 - [MESSAGE][INFO] - appium outlog: C:\Users\syfan\Katalon Studio\To Do App\Reports\20250803_105651\Neg_Task\20250803_105655\appium.log
+
+03-08-2025T10:59:11 - [MESSAGE][INFO] - appium errlog: C:\Users\syfan\Katalon Studio\To Do App\Reports\20250803_105651\Neg_Task\20250803_105655\appium_error.log
+
+03-08-2025T10:59:14 - [MESSAGE][INFO] - Appium server started on port 52,270
+
+03-08-2025T10:59:27 - [MESSAGE][PASSED] - Started application: 'C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk'
+
+03-08-2025T10:59:27 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Block/Open App' successfully
+
+03-08-2025T10:59:27 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up"), "Todo"): Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up' are matched.
+
+03-08-2025T10:59:29 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up' are matched.
+
+03-08-2025T10:59:29 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version"), "This app was built for an older version of Android. It might not work properly and doesn't include the latest security and privacy protections. Check for an update, or contact the app's developer."): Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version' are matched.
+
+03-08-2025T10:59:29 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version' are matched.
+
+03-08-2025T10:59:29 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/PopUp Page/Pop Up Version/Btn - OK"), 0): Tapped on element 'Object Repository/PopUp Page/Pop Up Version/Btn - OK'
+
+03-08-2025T10:59:29 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:30 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/PopUp Page/Pop Up Version/Btn - OK'
+
+03-08-2025T10:59:30 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1"), 0): Element 'Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1' is visible
+
+03-08-2025T10:59:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:31 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1' is visible
+
+03-08-2025T10:59:31 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task"), "Create task and Modify, 
+Add reminder and Specify 
+category of Task."): Actual text and expected text of test object 'Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task' are matched.
+
+03-08-2025T10:59:32 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task' are matched.
+
+03-08-2025T10:59:32 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1"), 0): Element 'Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1' is visible
+
+03-08-2025T10:59:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:33 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1' is visible
+
+03-08-2025T10:59:33 - [TEST_STEP][PASSED] - Action = userAction: null
+
+03-08-2025T10:59:33 - [TEST_STEP][PASSED] - switch (Action): null
+
+03-08-2025T10:59:33 - [TEST_STEP][PASSED] - Default: null
+
+03-08-2025T10:59:33 - [TEST_STEP][PASSED] - swipe(800, 1000, 100, 1000): Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:59:34 - [MESSAGE][PASSED] - Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:59:34 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 2 Page/ImageView Splashscreen 2"), 0): Element 'Object Repository/Splashscreen 2 Page/ImageView Splashscreen 2' is visible
+
+03-08-2025T10:59:34 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:35 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 2 Page/ImageView Splashscreen 2' is visible
+
+03-08-2025T10:59:35 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/Splashscreen 2 Page/TextView - Create Category, Modify and Manage"), "Create Category, Modify and Manage"): Actual text and expected text of test object 'Object Repository/Splashscreen 2 Page/TextView - Create Category, Modify and Manage' are matched.
+
+03-08-2025T10:59:36 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Splashscreen 2 Page/TextView - Create Category, Modify and Manage' are matched.
+
+03-08-2025T10:59:36 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 2 Page/Indicator Page - Splashscreen 2"), 0): Element 'Object Repository/Splashscreen 2 Page/Indicator Page - Splashscreen 2' is visible
+
+03-08-2025T10:59:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:36 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 2 Page/Indicator Page - Splashscreen 2' is visible
+
+03-08-2025T10:59:36 - [TEST_STEP][PASSED] - swipe(800, 1000, 100, 1000): Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:59:37 - [MESSAGE][PASSED] - Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:59:37 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-1"), 0): Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-1' is visible
+
+03-08-2025T10:59:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:38 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-1' is visible
+
+03-08-2025T10:59:38 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-2"), 0): Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-2' is visible
+
+03-08-2025T10:59:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:39 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-2' is visible
+
+03-08-2025T10:59:39 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-3"), 0): Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-3' is visible
+
+03-08-2025T10:59:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:40 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-3' is visible
+
+03-08-2025T10:59:40 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/Splashscreen 3 Page/TextView - Tap on task for more details.Swipe right to finish task and Swipe Right to delete task"), "Tap on task for more details.
+Swipe right to finish task and Swipe Right to delete task."): Actual text and expected text of test object 'Object Repository/Splashscreen 3 Page/TextView - Tap on task for more details.Swipe right to finish task and Swipe Right to delete task' are matched.
+
+03-08-2025T10:59:41 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Splashscreen 3 Page/TextView - Tap on task for more details.Swipe right to finish task and Swipe Right to delete task' are matched.
+
+03-08-2025T10:59:41 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/Indicator Page - Splashscreen 3"), 0): Element 'Object Repository/Splashscreen 3 Page/Indicator Page - Splashscreen 3' is visible
+
+03-08-2025T10:59:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:42 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/Indicator Page - Splashscreen 3' is visible
+
+03-08-2025T10:59:42 - [TEST_STEP][PASSED] - swipe(800, 1000, 100, 1000): Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:59:43 - [MESSAGE][PASSED] - Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:59:43 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 4 Page/Icon TODO - Splashscreen 4"), 0): Element 'Object Repository/Splashscreen 4 Page/Icon TODO - Splashscreen 4' is visible
+
+03-08-2025T10:59:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:44 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 4 Page/Icon TODO - Splashscreen 4' is visible
+
+03-08-2025T10:59:44 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Splashscreen 4 Page/Btn - GET STARTED"), 0): Tapped on element 'Object Repository/Splashscreen 4 Page/Btn - GET STARTED'
+
+03-08-2025T10:59:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Splashscreen 4 Page/Btn - GET STARTED'
+
+03-08-2025T10:59:44 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:59:44 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Homepage/TextView - Todo Homepage"), 0): Element 'Object Repository/Homepage/TextView - Todo Homepage' is visible
+
+03-08-2025T10:59:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:46 - [MESSAGE][PASSED] - Element 'Object Repository/Homepage/TextView - Todo Homepage' is visible
+
+03-08-2025T10:59:46 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Homepage/Btn Menu"), 0): Element 'Object Repository/Homepage/Btn Menu' is visible
+
+03-08-2025T10:59:46 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:46 - [MESSAGE][PASSED] - Element 'Object Repository/Homepage/Btn Menu' is visible
+
+03-08-2025T10:59:46 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Homepage/TextView - No task to show"), "No task to show"): Actual text and expected text of test object 'Object Repository/Homepage/TextView - No task to show' are matched.
+
+03-08-2025T10:59:47 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Homepage/TextView - No task to show' are matched.
+
+03-08-2025T10:59:47 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Homepage/Btn Plus Add Task"), 0): Element 'Object Repository/Homepage/Btn Plus Add Task' is visible
+
+03-08-2025T10:59:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:48 - [MESSAGE][PASSED] - Element 'Object Repository/Homepage/Btn Plus Add Task' is visible]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/NEG_Add Task" time="6.686" classname="Test Cases/NEG_Add Task" status="PASSED">
+         <system-out><![CDATA[03-08-2025T10:59:48 - [TEST_CASE][PASSED] - Test Cases/NEG_Add Task: Test Cases/NEG_Add Task
+
+03-08-2025T10:59:48 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:59:48 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:48 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:59:48 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:59:48 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:50 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:59:50 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:59:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:50 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:59:50 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:59:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:51 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:59:51 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:59:51 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:52 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:59:52 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:59:52 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:53 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:59:53 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:59:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:53 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:59:53 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:59:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:59:54 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Block/Close Apk" time="3.189" classname="Test Cases/Block/Close Apk" status="PASSED">
+         <system-out><![CDATA[03-08-2025T10:59:54 - [TEST_CASE][PASSED] - Test Cases/Block/Close Apk: Test Cases/Block/Close Apk
+
+03-08-2025T10:59:55 - [TEST_STEP][PASSED] - closeApplication(): Close app successfully
+
+03-08-2025T10:59:58 - [MESSAGE][PASSED] - Close app successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[03-08-2025T10:58:59 - [TEST_SUITE][PASSED] - Neg_Task: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

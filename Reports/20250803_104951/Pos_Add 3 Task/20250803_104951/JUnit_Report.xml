@@ -1,0 +1,1573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Pos_Add 3 Task" time="317.849" tests="4" failures="0" errors="0">
+   <testsuite name="Pos_Add 3 Task" tests="4" failures="0" errors="0" time="317.849" skipped="0" timestamp="2025-08-03T03:49:55.687Z" hostname="syfan - Syfani_Alya" id="Test Suites/Pos_Add 3 Task">
+      <properties>
+         <property name="deviceName" value="samsung SM-A528B (Android 14)"/>
+         <property name="devicePlatform" value="Android"/>
+         <property name="logFolder" value="C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_104951\\Pos_Add 3 Task\\20250803_104951"/>
+         <property name="logFiles" value="C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_104951\\Pos_Add 3 Task\\20250803_104951\\appium.log, C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_104951\\Pos_Add 3 Task\\20250803_104951\\appium_error.log, C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_104951\\Pos_Add 3 Task\\20250803_104951\\console0.log, C:\\Users\\syfan\\Katalon Studio\\To Do App\\Reports\\20250803_104951\\Pos_Add 3 Task\\20250803_104951\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="syfan - Syfani_Alya"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="appiumServerStatus" value="{&quot;value&quot;:{&quot;ready&quot;:true,&quot;message&quot;:&quot;The server is ready to accept new connections&quot;,&quot;build&quot;:{&quot;version&quot;:&quot;2.11.3&quot;}}}"/>
+         <property name="katalonVersion" value="10.2.3.0"/>
+         <property name="deviceOS" value="Android"/>
+         <property name="appiumVersion" value="2.11.3"/>
+         <property name="userFullName" value="Syfani Alya Fauziyyah"/>
+         <property name="deviceId" value="RRCT401RM5H"/>
+         <property name="deviceName" value="samsung SM-A528B (Android 14)"/>
+         <property name="deviceOSVersion" value="14"/>
+         <property name="deviceModel" value="SM-A528B"/>
+         <property name="hostAddress" value="192.168.83.217"/>
+         <property name="projectName" value="To Do App"/>
+         <property name="deviceManufacturer" value="samsung"/>
+      </properties>
+      <testcase name="Test Cases/POS_Splashscreen" time="55.902" classname="Test Cases/POS_Splashscreen" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) userA...":""}]]></property>
+         </properties>
+         <system-out><![CDATA[03-08-2025T10:49:56 - [TEST_CASE][PASSED] - Test Cases/POS_Splashscreen: Test Cases/POS_Splashscreen
+
+03-08-2025T10:49:57 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Block/Open App"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Block/Open App' successfully
+
+03-08-2025T10:49:57 - [TEST_CASE][PASSED] - Test Cases/Block/Open App: Test Cases/Block/Open App
+
+03-08-2025T10:49:57 - [TEST_STEP][PASSED] - startApplication("C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk", true): Started application: 'C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk'
+
+03-08-2025T10:49:57 - [MESSAGE][INFO] - Starting application: 'C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk'
+
+03-08-2025T10:49:57 - [MESSAGE][INFO] - Detected NodeJS location: "C:\Program Files\nodejs\node.exe"
+
+03-08-2025T10:50:08 - [MESSAGE][INFO] - PATH: C:\Program Files\nodejs;
+
+03-08-2025T10:50:08 - [MESSAGE][INFO] - APPIUM_HOME: C:\Users\syfan\.appium
+
+03-08-2025T10:50:08 - [MESSAGE][INFO] - appium outlog: C:\Users\syfan\Katalon Studio\To Do App\Reports\20250803_104951\Pos_Add 3 Task\20250803_104951\appium.log
+
+03-08-2025T10:50:08 - [MESSAGE][INFO] - appium errlog: C:\Users\syfan\Katalon Studio\To Do App\Reports\20250803_104951\Pos_Add 3 Task\20250803_104951\appium_error.log
+
+03-08-2025T10:50:11 - [MESSAGE][INFO] - Appium server started on port 51,792
+
+03-08-2025T10:50:31 - [MESSAGE][PASSED] - Started application: 'C:\Users\syfan\Downloads\Todo_2.0_APKPure.apk'
+
+03-08-2025T10:50:31 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Block/Open App' successfully
+
+03-08-2025T10:50:31 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up"), "Todo"): Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up' are matched.
+
+03-08-2025T10:50:34 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up' are matched.
+
+03-08-2025T10:50:34 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version"), "This app was built for an older version of Android. It might not work properly and doesn't include the latest security and privacy protections. Check for an update, or contact the app's developer."): Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version' are matched.
+
+03-08-2025T10:50:34 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version' are matched.
+
+03-08-2025T10:50:34 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/PopUp Page/Pop Up Version/Btn - OK"), 0): Tapped on element 'Object Repository/PopUp Page/Pop Up Version/Btn - OK'
+
+03-08-2025T10:50:34 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:36 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/PopUp Page/Pop Up Version/Btn - OK'
+
+03-08-2025T10:50:36 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1"), 0): Element 'Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1' is visible
+
+03-08-2025T10:50:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:36 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1' is visible
+
+03-08-2025T10:50:36 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task"), "Create task and Modify, 
+Add reminder and Specify 
+category of Task."): Actual text and expected text of test object 'Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task' are matched.
+
+03-08-2025T10:50:37 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task' are matched.
+
+03-08-2025T10:50:37 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1"), 0): Element 'Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1' is visible
+
+03-08-2025T10:50:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:38 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1' is visible
+
+03-08-2025T10:50:38 - [TEST_STEP][PASSED] - Action = userAction: null
+
+03-08-2025T10:50:38 - [TEST_STEP][PASSED] - switch (Action): null
+
+03-08-2025T10:50:38 - [TEST_STEP][PASSED] - Default: null
+
+03-08-2025T10:50:38 - [TEST_STEP][PASSED] - swipe(800, 1000, 100, 1000): Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:50:39 - [MESSAGE][PASSED] - Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:50:39 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 2 Page/ImageView Splashscreen 2"), 0): Element 'Object Repository/Splashscreen 2 Page/ImageView Splashscreen 2' is visible
+
+03-08-2025T10:50:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:40 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 2 Page/ImageView Splashscreen 2' is visible
+
+03-08-2025T10:50:40 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/Splashscreen 2 Page/TextView - Create Category, Modify and Manage"), "Create Category, Modify and Manage"): Actual text and expected text of test object 'Object Repository/Splashscreen 2 Page/TextView - Create Category, Modify and Manage' are matched.
+
+03-08-2025T10:50:41 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Splashscreen 2 Page/TextView - Create Category, Modify and Manage' are matched.
+
+03-08-2025T10:50:41 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 2 Page/Indicator Page - Splashscreen 2"), 0): Element 'Object Repository/Splashscreen 2 Page/Indicator Page - Splashscreen 2' is visible
+
+03-08-2025T10:50:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:41 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 2 Page/Indicator Page - Splashscreen 2' is visible
+
+03-08-2025T10:50:41 - [TEST_STEP][PASSED] - swipe(800, 1000, 100, 1000): Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:50:42 - [MESSAGE][PASSED] - Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:50:42 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-1"), 0): Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-1' is visible
+
+03-08-2025T10:50:42 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:44 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-1' is visible
+
+03-08-2025T10:50:44 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-2"), 0): Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-2' is visible
+
+03-08-2025T10:50:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:44 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-2' is visible
+
+03-08-2025T10:50:44 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-3"), 0): Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-3' is visible
+
+03-08-2025T10:50:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:45 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/ImageView Splashscreen 3-3' is visible
+
+03-08-2025T10:50:45 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/Splashscreen 3 Page/TextView - Tap on task for more details.Swipe right to finish task and Swipe Right to delete task"), "Tap on task for more details.
+Swipe right to finish task and Swipe Right to delete task."): Actual text and expected text of test object 'Object Repository/Splashscreen 3 Page/TextView - Tap on task for more details.Swipe right to finish task and Swipe Right to delete task' are matched.
+
+03-08-2025T10:50:45 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Splashscreen 3 Page/TextView - Tap on task for more details.Swipe right to finish task and Swipe Right to delete task' are matched.
+
+03-08-2025T10:50:45 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 3 Page/Indicator Page - Splashscreen 3"), 0): Element 'Object Repository/Splashscreen 3 Page/Indicator Page - Splashscreen 3' is visible
+
+03-08-2025T10:50:45 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:45 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 3 Page/Indicator Page - Splashscreen 3' is visible
+
+03-08-2025T10:50:45 - [TEST_STEP][PASSED] - swipe(800, 1000, 100, 1000): Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:50:46 - [MESSAGE][PASSED] - Swiped from 800,1,000 to 100,1,000
+
+03-08-2025T10:50:46 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Splashscreen 4 Page/Icon TODO - Splashscreen 4"), 0): Element 'Object Repository/Splashscreen 4 Page/Icon TODO - Splashscreen 4' is visible
+
+03-08-2025T10:50:46 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:48 - [MESSAGE][PASSED] - Element 'Object Repository/Splashscreen 4 Page/Icon TODO - Splashscreen 4' is visible
+
+03-08-2025T10:50:48 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Splashscreen 4 Page/Btn - GET STARTED"), 0): Tapped on element 'Object Repository/Splashscreen 4 Page/Btn - GET STARTED'
+
+03-08-2025T10:50:48 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:49 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Splashscreen 4 Page/Btn - GET STARTED'
+
+03-08-2025T10:50:49 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:50:49 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Homepage/TextView - Todo Homepage"), 0): Element 'Object Repository/Homepage/TextView - Todo Homepage' is visible
+
+03-08-2025T10:50:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:50 - [MESSAGE][PASSED] - Element 'Object Repository/Homepage/TextView - Todo Homepage' is visible
+
+03-08-2025T10:50:50 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Homepage/Btn Menu"), 0): Element 'Object Repository/Homepage/Btn Menu' is visible
+
+03-08-2025T10:50:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:51 - [MESSAGE][PASSED] - Element 'Object Repository/Homepage/Btn Menu' is visible
+
+03-08-2025T10:50:51 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Homepage/TextView - No task to show"), "No task to show"): Actual text and expected text of test object 'Object Repository/Homepage/TextView - No task to show' are matched.
+
+03-08-2025T10:50:51 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Homepage/TextView - No task to show' are matched.
+
+03-08-2025T10:50:51 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Homepage/Btn Plus Add Task"), 0): Element 'Object Repository/Homepage/Btn Plus Add Task' is visible
+
+03-08-2025T10:50:52 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:52 - [MESSAGE][PASSED] - Element 'Object Repository/Homepage/Btn Plus Add Task' is visible]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/POS_Add 3 Task" time="84.762" classname="Test Cases/POS_Add 3 Task" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"title_task":"Study","criteria_comple...":"All Homework Done","category":"Personal"}]]></property>
+         </properties>
+         <system-out><![CDATA[03-08-2025T10:50:52 - [TEST_CASE][PASSED] - Test Cases/POS_Add 3 Task: Test Cases/POS_Add 3 Task
+
+03-08-2025T10:50:52 - [TEST_STEP][PASSED] - TaskData = findTestData("Data Files/Data Test"): null
+
+03-08-2025T10:50:53 - [TEST_STEP][PASSED] - for ([i = 1, i <= TaskData.getRowNumbers(), (i++)]): Delayed 2 second(s)
+
+03-08-2025T10:50:53 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:50:53 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:50:53 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:50:53 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:50:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:53 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:50:53 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:50:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:55 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:50:55 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:50:55 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:55 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:50:55 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Study' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:50:55 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:50:59 - [MESSAGE][PASSED] - Text 'Study' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:50:59 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:50:59 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:00 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:51:00 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'All Homework Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:51:00 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:03 - [MESSAGE][PASSED] - Text 'All Homework Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:51:03 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:51:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:03 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:51:04 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:51:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:51:04 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:51:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:07 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:51:07 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:51:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:08 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:51:08 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:51:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:09 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:51:09 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:51:09 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:10 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:51:10 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:51:10 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:12 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:51:12 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:51:12 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:13 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:51:13 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:51:13 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:14 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:51:14 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:51:14 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:15 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:51:15 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:51:15 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:16 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:51:16 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:51:16 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:17 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:51:17 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:51:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:17 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:51:17 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:51:17 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:51:17 - [TEST_STEP][PASSED] - case "Personal":: null
+
+03-08-2025T10:51:17 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Personal"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Personal'
+
+03-08-2025T10:51:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:19 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Personal'
+
+03-08-2025T10:51:19 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:51:19 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:51:19 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:19 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:51:19 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:51:19 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:20 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:51:20 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:51:22 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+03-08-2025T10:51:22 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:51:22 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:51:22 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:51:22 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:51:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:22 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:51:22 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:51:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:24 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:51:24 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:51:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:24 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:51:24 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Go to Bank' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:51:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:27 - [MESSAGE][PASSED] - Text 'Go to Bank' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:51:27 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:51:27 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:28 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:51:28 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'Card Replacement' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:51:28 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:30 - [MESSAGE][PASSED] - Text 'Card Replacement' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:51:30 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:51:30 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:31 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:51:31 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:51:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:32 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:51:32 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:51:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:33 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:51:33 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:51:33 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:35 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:51:35 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:51:35 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:36 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:51:36 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:51:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:37 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:51:37 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:51:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:37 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:51:37 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:51:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:39 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:51:39 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:51:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:40 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:51:40 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:51:40 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:41 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:51:41 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:51:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:42 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:51:42 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:51:42 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:43 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:51:43 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:51:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:43 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:51:43 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:51:43 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:51:43 - [TEST_STEP][PASSED] - case "Banking":: null
+
+03-08-2025T10:51:43 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Banking"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Banking'
+
+03-08-2025T10:51:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:45 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Banking'
+
+03-08-2025T10:51:45 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:51:45 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:51:45 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:45 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:51:45 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:51:45 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:46 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:51:46 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:51:48 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+03-08-2025T10:51:48 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:51:48 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:51:48 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:51:48 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:51:48 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:49 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:51:49 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:51:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:50 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:51:50 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:51:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:51 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:51:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Grocery' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:51:51 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:54 - [MESSAGE][PASSED] - Text 'Grocery' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:51:54 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:51:54 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:55 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:51:55 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'All Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:51:55 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:58 - [MESSAGE][PASSED] - Text 'All Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:51:58 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:51:58 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:58 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:51:58 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:51:58 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:51:59 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:51:59 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:51:59 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:01 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:52:01 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:52:01 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:02 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:52:02 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:52:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:03 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:52:03 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:52:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:52:04 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:52:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:52:04 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:52:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:07 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:52:07 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:52:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:07 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:52:07 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:52:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:08 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:52:08 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:52:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:09 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:52:09 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:52:09 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:10 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:52:10 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:52:10 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:11 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:52:11 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:52:11 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:52:11 - [TEST_STEP][PASSED] - case "Shopping":: null
+
+03-08-2025T10:52:11 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Shopping"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Shopping'
+
+03-08-2025T10:52:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:13 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Shopping'
+
+03-08-2025T10:52:13 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:52:13 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:52:13 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:14 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:52:14 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:52:14 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:15 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:52:15 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:52:17 - [MESSAGE][PASSED] - Delayed 2 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/POS_Add 3 Task" time="89.69" classname="Test Cases/POS_Add 3 Task" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"title_task":"Go to Bank","criteria_comple...":"Card Replacement","category":"Banking"}]]></property>
+         </properties>
+         <system-out><![CDATA[03-08-2025T10:52:17 - [TEST_CASE][PASSED] - Test Cases/POS_Add 3 Task: Test Cases/POS_Add 3 Task
+
+03-08-2025T10:52:17 - [TEST_STEP][PASSED] - TaskData = findTestData("Data Files/Data Test"): null
+
+03-08-2025T10:52:17 - [TEST_STEP][PASSED] - for ([i = 1, i <= TaskData.getRowNumbers(), (i++)]): Delayed 2 second(s)
+
+03-08-2025T10:52:17 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:52:17 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:52:17 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:52:17 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:52:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:17 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:52:17 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:52:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:19 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:52:19 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:52:19 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:20 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:52:20 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Study' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:52:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:22 - [MESSAGE][PASSED] - Text 'Study' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:52:22 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:52:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:24 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:52:24 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'All Homework Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:52:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:26 - [MESSAGE][PASSED] - Text 'All Homework Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:52:26 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:52:26 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:27 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:52:27 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:52:27 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:28 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:52:28 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:52:28 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:30 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:52:30 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:52:30 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:31 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:52:31 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:52:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:32 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:52:32 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:52:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:33 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:52:33 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:52:33 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:34 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:52:34 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:52:34 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:36 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:52:36 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:52:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:38 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:52:38 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:52:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:39 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:52:39 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:52:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:40 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:52:40 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:52:40 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:41 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:52:41 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:52:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:41 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:52:41 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:52:41 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:52:41 - [TEST_STEP][PASSED] - case "Personal":: null
+
+03-08-2025T10:52:41 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Personal"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Personal'
+
+03-08-2025T10:52:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:43 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Personal'
+
+03-08-2025T10:52:43 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:52:43 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:52:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:43 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:52:43 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:52:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:52:44 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:52:46 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+03-08-2025T10:52:46 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:52:46 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:52:46 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:52:46 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:52:46 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:47 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:52:47 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:52:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:49 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:52:49 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:52:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:49 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:52:49 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Go to Bank' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:52:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:52 - [MESSAGE][PASSED] - Text 'Go to Bank' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:52:52 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:52:52 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:53 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:52:53 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'Card Replacement' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:52:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:56 - [MESSAGE][PASSED] - Text 'Card Replacement' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:52:56 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:52:56 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:57 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:52:57 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:52:57 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:52:58 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:52:58 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:52:58 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:01 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:53:01 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:53:01 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:02 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:53:02 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:53:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:03 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:53:03 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:53:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:53:04 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:53:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:05 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:53:05 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:53:05 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:08 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:53:08 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:53:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:09 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:53:09 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:53:09 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:10 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:53:10 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:53:10 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:11 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:53:11 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:53:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:11 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:53:11 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:53:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:12 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:53:12 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:53:12 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:53:12 - [TEST_STEP][PASSED] - case "Banking":: null
+
+03-08-2025T10:53:12 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Banking"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Banking'
+
+03-08-2025T10:53:12 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:14 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Banking'
+
+03-08-2025T10:53:14 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:53:14 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:53:14 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:14 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:53:14 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:53:14 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:15 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:53:15 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:53:17 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+03-08-2025T10:53:17 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:53:17 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:53:17 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:53:17 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:53:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:18 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:53:18 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:53:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:20 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:53:20 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:53:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:20 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:53:20 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Grocery' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:53:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:23 - [MESSAGE][PASSED] - Text 'Grocery' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:53:23 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:53:23 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:24 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:53:24 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'All Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:53:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:27 - [MESSAGE][PASSED] - Text 'All Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:53:27 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:53:27 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:28 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:53:28 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:53:28 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:30 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:53:30 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:53:30 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:31 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:53:31 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:53:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:33 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:53:33 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:53:33 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:34 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:53:34 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:53:34 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:34 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:53:34 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:53:34 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:35 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:53:35 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:53:35 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:38 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:53:38 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:53:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:39 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:53:39 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:53:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:40 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:53:40 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:53:40 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:41 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:53:41 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:53:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:41 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:53:41 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:53:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:42 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:53:42 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:53:42 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:53:42 - [TEST_STEP][PASSED] - case "Shopping":: null
+
+03-08-2025T10:53:42 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Shopping"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Shopping'
+
+03-08-2025T10:53:42 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Shopping'
+
+03-08-2025T10:53:44 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:53:44 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:53:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:44 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:53:44 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:53:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:53:44 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:53:46 - [MESSAGE][PASSED] - Delayed 2 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/POS_Add 3 Task" time="86.569" classname="Test Cases/POS_Add 3 Task" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"title_task":"Grocery","criteria_comple...":"All Done","category":"Shopping"}]]></property>
+         </properties>
+         <system-out><![CDATA[03-08-2025T10:53:46 - [TEST_CASE][PASSED] - Test Cases/POS_Add 3 Task: Test Cases/POS_Add 3 Task
+
+03-08-2025T10:53:46 - [TEST_STEP][PASSED] - TaskData = findTestData("Data Files/Data Test"): null
+
+03-08-2025T10:53:47 - [TEST_STEP][PASSED] - for ([i = 1, i <= TaskData.getRowNumbers(), (i++)]): Delayed 2 second(s)
+
+03-08-2025T10:53:47 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:53:47 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:53:47 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:53:47 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:53:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:47 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:53:47 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:53:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:49 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:53:49 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:53:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:50 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:53:50 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Study' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:53:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:53 - [MESSAGE][PASSED] - Text 'Study' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:53:53 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:53:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:54 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:53:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'All Homework Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:53:54 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:55 - [MESSAGE][PASSED] - Text 'All Homework Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:53:55 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:53:55 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:56 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:53:56 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:53:56 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:53:58 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:53:58 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:53:58 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:00 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:54:00 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:54:00 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:01 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:54:01 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:54:01 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:02 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:54:02 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:54:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:03 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:54:03 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:54:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:54:04 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:54:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:06 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:54:06 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:54:06 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:07 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:54:07 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:54:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:08 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:54:08 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:54:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:09 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:54:09 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:54:09 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:10 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:54:10 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:54:10 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:11 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:54:11 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:54:11 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:54:11 - [TEST_STEP][PASSED] - case "Personal":: null
+
+03-08-2025T10:54:11 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Personal"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Personal'
+
+03-08-2025T10:54:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:12 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Personal'
+
+03-08-2025T10:54:12 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:54:12 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:54:12 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:13 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:54:13 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:54:13 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:13 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:54:13 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:54:15 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+03-08-2025T10:54:15 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:54:15 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:54:15 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:54:15 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:54:15 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:16 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:54:16 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:54:16 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:17 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:54:17 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:54:17 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:18 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:54:18 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Go to Bank' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:54:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:21 - [MESSAGE][PASSED] - Text 'Go to Bank' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:54:21 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:54:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:22 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:54:22 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'Card Replacement' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:54:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:25 - [MESSAGE][PASSED] - Text 'Card Replacement' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:54:25 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:54:25 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:26 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:54:26 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:54:26 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:26 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:54:26 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:54:26 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:28 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:54:28 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:54:28 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:29 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:54:29 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:54:29 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:31 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:54:31 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:54:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:31 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:54:31 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:54:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:32 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:54:32 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:54:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:34 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:54:34 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:54:34 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:35 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:54:35 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:54:35 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:36 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:54:36 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:54:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:37 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:54:37 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:54:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:38 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:54:38 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:54:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:38 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:54:38 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:54:38 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:54:38 - [TEST_STEP][PASSED] - case "Banking":: null
+
+03-08-2025T10:54:38 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Banking"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Banking'
+
+03-08-2025T10:54:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:40 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Banking'
+
+03-08-2025T10:54:40 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:54:40 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:54:40 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:41 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:54:41 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:54:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:42 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:54:42 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:54:44 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+03-08-2025T10:54:44 - [TEST_STEP][PASSED] - title_task = TaskData.getValue("title_task", i): null
+
+03-08-2025T10:54:44 - [TEST_STEP][PASSED] - criteria_completed = TaskData.getValue("criteria_completed", i): null
+
+03-08-2025T10:54:44 - [TEST_STEP][PASSED] - category = TaskData.getValue("category", i): null
+
+03-08-2025T10:54:44 - [TEST_STEP][PASSED] - tap(findTestObject("Homepage/Btn - Add Task"), 0): Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:54:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Homepage/Btn - Add Task'
+
+03-08-2025T10:54:44 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add Task"), 0): Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:54:44 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:46 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add Task' is visible
+
+03-08-2025T10:54:46 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Task Title"), 0): Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:54:46 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:47 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Task Title' is visible
+
+03-08-2025T10:54:47 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter task title"), title_task, 0): Text 'Grocery' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:54:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:50 - [MESSAGE][PASSED] - Text 'Grocery' has been set to element 'Object Repository/Task Page/Input Text - Enter task title'
+
+03-08-2025T10:54:50 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - What is to be done"), 0): Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:54:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:51 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - What is to be done' is visible
+
+03-08-2025T10:54:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Task Page/Input Text - Enter your task"), criteria_completed, 0): Text 'All Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:54:51 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:53 - [MESSAGE][PASSED] - Text 'All Done' has been set to element 'Object Repository/Task Page/Input Text - Enter your task'
+
+03-08-2025T10:54:53 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Set reminder date and time (optional)"), 0): Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:54:53 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:54 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Set reminder date and time (optional)' is visible
+
+03-08-2025T10:54:54 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Date"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:54:54 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:54 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Date'
+
+03-08-2025T10:54:54 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Year - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:54:54 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:57 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Year - 2025'
+
+03-08-2025T10:54:57 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/TextView - 2025"), 0): Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:54:57 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:54:58 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/TextView - 2025'
+
+03-08-2025T10:54:58 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Date - 4"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:54:58 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:00 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Date - 4'
+
+03-08-2025T10:55:00 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Date/Btn - OK Set date"), 0): Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:55:00 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:01 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Date/Btn - OK Set date'
+
+03-08-2025T10:55:01 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Input - Set Time"), 0): Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:55:01 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:02 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Input - Set Time'
+
+03-08-2025T10:55:02 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Hour - 1"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:55:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:04 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Hour - 1'
+
+03-08-2025T10:55:04 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Minute - 00"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:55:04 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:06 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Minute - 00'
+
+03-08-2025T10:55:06 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/RadioButton - PM"), 0): Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:55:06 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:07 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/RadioButton - PM'
+
+03-08-2025T10:55:07 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Set Time/Btn - OK Set time"), 0): Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:55:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:08 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Set Time/Btn - OK Set time'
+
+03-08-2025T10:55:08 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/TextView - Add to category"), 0): Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:55:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:08 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/TextView - Add to category' is visible
+
+03-08-2025T10:55:08 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/Category Option"), 0): Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:55:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:08 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/Category Option'
+
+03-08-2025T10:55:08 - [TEST_STEP][PASSED] - Category = category: null
+
+03-08-2025T10:55:08 - [TEST_STEP][PASSED] - switch (Category): null
+
+03-08-2025T10:55:08 - [TEST_STEP][PASSED] - case "Shopping":: null
+
+03-08-2025T10:55:08 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Category/CheckedTextView - Shopping"), 0): Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Shopping'
+
+03-08-2025T10:55:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:10 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Category/CheckedTextView - Shopping'
+
+03-08-2025T10:55:10 - [TEST_STEP][PASSED] - break: null
+
+03-08-2025T10:55:10 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/Task Page/Save Task"), 0): Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:55:10 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:11 - [MESSAGE][PASSED] - Element 'Object Repository/Task Page/Save Task' is visible
+
+03-08-2025T10:55:11 - [TEST_STEP][PASSED] - tap(findTestObject("Object Repository/Task Page/Save Task"), 0): Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:55:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+03-08-2025T10:55:11 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/Task Page/Save Task'
+
+03-08-2025T10:55:11 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+03-08-2025T10:55:13 - [MESSAGE][PASSED] - Delayed 2 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[03-08-2025T10:49:55 - [TEST_SUITE][PASSED] - Pos_Add 3 Task: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

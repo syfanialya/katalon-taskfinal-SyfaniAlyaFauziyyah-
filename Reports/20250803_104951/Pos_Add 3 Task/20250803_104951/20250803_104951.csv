@@ -1,0 +1,35 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Pos_Add 3 Task,,,,03-08-2025 10:49:55,03-08-2025 10:55:15,5m - 19.956s,PASSED
+,,,,,,,
+Test Cases/POS_Splashscreen,,,,03-08-2025 10:49:56,03-08-2025 10:50:52,55.902s,PASSED
+"DATA BINDING - {""(Default) userA..."":""""}",,,,,,,
+"callTestCase(findTestCase(""Block/Open App""), [:], STOP_ON_FAILURE)",,,,03-08-2025 10:49:57,03-08-2025 10:50:31,34.096s,PASSED
+"verifyElementText(findTestObject(""Object Repository/PopUp Page/Pop Up Version/TextView - Todo Pop Up""), ""Todo"")",,,,03-08-2025 10:50:31,03-08-2025 10:50:34,2.912s,PASSED
+"verifyElementText(findTestObject(""Object Repository/PopUp Page/Pop Up Version/TextView - Pop Up Allert Version""), ""This app was built for an older version of Android. It might not work properly and doesn't include the latest security and privacy protections. Check for an update, or contact the app's developer."")",,,,03-08-2025 10:50:34,03-08-2025 10:50:34,0.905s,PASSED
+"tap(findTestObject(""Object Repository/PopUp Page/Pop Up Version/Btn - OK""), 0)",,,,03-08-2025 10:50:34,03-08-2025 10:50:36,1.548s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Splashscreen 1 Page/ImageView Splashscreen 1""), 0)",,,,03-08-2025 10:50:36,03-08-2025 10:50:36,0.403s,PASSED
+"verifyElementText(findTestObject(""Object Repository/Splashscreen 1 Page/TextView - Create task and Modify, Add reminder and Specify category of Task""), ""Create task and Modify, 
+Add reminder and Specify 
+category of Task."")",,,,03-08-2025 10:50:36,03-08-2025 10:50:37,0.843s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Splashscreen 1 Page/Indicator Page - Splashscreen 1""), 0)",,,,03-08-2025 10:50:37,03-08-2025 10:50:38,0.322s,PASSED
+Action = userAction,,,,03-08-2025 10:50:38,03-08-2025 10:50:38,0.008s,PASSED
+switch (Action),,,,03-08-2025 10:50:38,03-08-2025 10:50:49,11.088s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/TextView - Todo Homepage""), 0)",,,,03-08-2025 10:50:49,03-08-2025 10:50:50,1.799s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/Btn Menu""), 0)",,,,03-08-2025 10:50:50,03-08-2025 10:50:51,0.720s,PASSED
+"verifyElementText(findTestObject(""Homepage/TextView - No task to show""), ""No task to show"")",,,,03-08-2025 10:50:51,03-08-2025 10:50:51,0.333s,PASSED
+"verifyElementVisible(findTestObject(""Object Repository/Homepage/Btn Plus Add Task""), 0)",,,,03-08-2025 10:50:51,03-08-2025 10:50:52,0.307s,PASSED
+,,,,,,,
+Test Cases/POS_Add 3 Task,,,,03-08-2025 10:50:52,03-08-2025 10:52:17,1m - 24.762s,PASSED
+"DATA BINDING - {""title_task"":""Study"",""criteria_comple..."":""All Homework Done"",""category"":""Personal""}",,,,,,,
+"TaskData = findTestData(""Data Files/Data Test"")",,,,03-08-2025 10:50:52,03-08-2025 10:50:53,0.717s,PASSED
+"for ([i = 1, i <= TaskData.getRowNumbers(), (i++)])",,,,03-08-2025 10:50:53,03-08-2025 10:52:17,1m - 23.680s,PASSED
+,,,,,,,
+Test Cases/POS_Add 3 Task,,,,03-08-2025 10:52:17,03-08-2025 10:53:46,1m - 29.690s,PASSED
+"DATA BINDING - {""title_task"":""Go to Bank"",""criteria_comple..."":""Card Replacement"",""category"":""Banking""}",,,,,,,
+"TaskData = findTestData(""Data Files/Data Test"")",,,,03-08-2025 10:52:17,03-08-2025 10:52:17,0.031s,PASSED
+"for ([i = 1, i <= TaskData.getRowNumbers(), (i++)])",,,,03-08-2025 10:52:17,03-08-2025 10:53:46,1m - 29.625s,PASSED
+,,,,,,,
+Test Cases/POS_Add 3 Task,,,,03-08-2025 10:53:46,03-08-2025 10:55:13,1m - 26.569s,PASSED
+"DATA BINDING - {""title_task"":""Grocery"",""criteria_comple..."":""All Done"",""category"":""Shopping""}",,,,,,,
+"TaskData = findTestData(""Data Files/Data Test"")",,,,03-08-2025 10:53:46,03-08-2025 10:53:47,0.029s,PASSED
+"for ([i = 1, i <= TaskData.getRowNumbers(), (i++)])",,,,03-08-2025 10:53:47,03-08-2025 10:55:13,1m - 26.509s,PASSED

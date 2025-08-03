@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>POS_Edit Task</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8cb263ff-39d9-4f21-817d-b9bc011e9561</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9592ab37-bf54-4dfd-a334-c902a59b7d94</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3e97f322-b836-41ea-b2cb-45893865929c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d7a00261-4602-495b-9091-673d845d49c6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b9182262-e81c-4ff9-bbfd-e2b448eaf206</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>228a9fc0-bd12-4c79-981d-74c55034e0cd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f9c7274b-5ad3-4f99-9082-8dc8742ddb37</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Go to Bank'</defaultValue>
+      <description></description>
+      <id>9592ab37-bf54-4dfd-a334-c902a59b7d94</id>
+      <masked>false</masked>
+      <name>title_task</name>
+   </variable>
+   <variable>
+      <defaultValue>'CIF Maintenance'</defaultValue>
+      <description></description>
+      <id>3e97f322-b836-41ea-b2cb-45893865929c</id>
+      <masked>false</masked>
+      <name>criteria_completed</name>
+   </variable>
+   <variable>
+      <defaultValue>'Banking'</defaultValue>
+      <description></description>
+      <id>d7a00261-4602-495b-9091-673d845d49c6</id>
+      <masked>false</masked>
+      <name>category</name>
+   </variable>
+   <variable>
+      <defaultValue>'Grocery'</defaultValue>
+      <description></description>
+      <id>b9182262-e81c-4ff9-bbfd-e2b448eaf206</id>
+      <masked>false</masked>
+      <name>edit_title_task</name>
+   </variable>
+   <variable>
+      <defaultValue>'All Done'</defaultValue>
+      <description></description>
+      <id>228a9fc0-bd12-4c79-981d-74c55034e0cd</id>
+      <masked>false</masked>
+      <name>edit_criteria_completed</name>
+   </variable>
+   <variable>
+      <defaultValue>'Shopping'</defaultValue>
+      <description></description>
+      <id>f9c7274b-5ad3-4f99-9082-8dc8742ddb37</id>
+      <masked>false</masked>
+      <name>edit_category</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,4 @@
+{"testCaseName":"Test Cases/POS_Splashscreen","testCaseId":"Test Cases/POS_Splashscreen","iterationVariableName":""}
+{"testCaseName":"Test Cases/POS_Add 3 Task","testCaseId":"Test Cases/POS_Add 3 Task","iterationVariableName":"","bindedValues":{"title_task":"\u0027Study\u0027","criteria_completed":"\u0027All Homework Done\u0027","category":"\u0027Personal\u0027"}}
+{"testCaseName":"Test Cases/POS_Add 3 Task","testCaseId":"Test Cases/POS_Add 3 Task","iterationVariableName":"","bindedValues":{"title_task":"\u0027Go to Bank\u0027","criteria_completed":"\u0027Card Replacement\u0027","category":"\u0027Banking\u0027"}}
+{"testCaseName":"Test Cases/POS_Add 3 Task","testCaseId":"Test Cases/POS_Add 3 Task","iterationVariableName":"","bindedValues":{"title_task":"\u0027Grocery\u0027","criteria_completed":"\u0027All Done\u0027","category":"\u0027Shopping\u0027"}}

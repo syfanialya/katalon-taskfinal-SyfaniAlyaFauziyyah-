@@ -1,0 +1,116 @@
+[38;5;112m[Appium][0m Welcome to Appium v2.11.3
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, loglevel: [32m'info'[39m, port: [33m60652[39m }
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:60652/wd/hub
+[38;5;112m[Appium][0m You can provide the following URLs in your client code to connect to this server:
+	http://192.168.83.217:60652/wd/hub
+	http://127.0.0.1:60652/wd/hub (only accessible from the same host)
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@4.2.5 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m Available plugins:
+[38;5;112m[Appium][0m   - appium-dashboard@v2.0.3
+[38;5;112m[Appium][0m   - device-farm@10.0.6
+[38;5;112m[Appium][0m No plugins activated. Use the --use-plugins flag with names of plugins to activate
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m5 ms - 111[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m1 ms - 111[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:appActivity":".Settings","appium:appPackage":"com.android.settings","appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"samsung SM-A528B (Android 14)","appium:newCommandTimeout":1800,"appium:platformName":"ANDROID","appium:platformVersion":"14","appium:systemPort":8203,"appium:udid":"RRCT401RM5H","platformName":"ANDROID"}]},"desiredCapabilities":{"appium:appActivity":".Settings","appium:appPackage":"com.android.settings","appium:autoGrantPermissions":true,"appium:automationName":"uiautomator2","appium:deviceName":"samsung SM-A528B (Android 14)","appium:newCommandTimeout":1800,"appium:platformName":"ANDROID","appium:platformVersion":"14","appium:systemPort":8203,"appium:udid":"RRCT401RM5H"}}[39m
+[38;5;123m[BaseDriver][0m Ignoring capability 'appium:platformName=ANDROID' and using capability 'platformName=ANDROID'
+[38;5;123m[BaseDriver][0m The capabilities ["platformName"] are standard capabilities and do not require "appium:" prefix
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'uiautomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\syfan\.appium\node_modules\appium-uiautomator2-driver
+[38;5;217m[AppiumDriver@ec69][0m Appium v2.11.3 creating new AndroidUiautomator2Driver (v4.2.5) session
+[38;5;217m[AppiumDriver@ec69][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;217m[AppiumDriver@ec69][0m Appium's BaseDriver version is 9.18.0
+[38;5;217m[AppiumDriver@ec69][0m AndroidUiautomator2Driver's BaseDriver version is 9.18.0
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Session created with session id: bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;229m[ADB][0m Found 1 'build-tools' folders under 'C:\Users\syfan\AppData\Local\Android\Sdk' (newest first):
+[38;5;108m[bd9880bc][0m[38;5;229m[ADB][0m     C:\Users\syfan\AppData\Local\Android\Sdk\build-tools\36.0.0
+[38;5;108m[bd9880bc][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\syfan\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Retrieving device list
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Using device: RRCT401RM5H
+[38;5;108m[bd9880bc][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\syfan\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Starting 'com.android.settings' directly on the device
+[38;5;108m[bd9880bc][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Relaxing hidden api policy
+[38;5;108m[bd9880bc][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\syfan\AppData\Local\Android\Sdk\build-tools\36.0.0\aapt2.exe'
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Server packages are not going to be (re)installed
+[38;5;108m[bd9880bc][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Starting UIAutomator2 server 7.6.2
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Using UIAutomator2 server from 'C:\Users\syfan\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v7.6.2.apk' and test from 'C:\Users\syfan\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m socket hang up
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m socket hang up
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Determined the downstream protocol as 'W3C'
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Screen already unlocked, doing nothing
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Starting 'com.android.settings/.Settings' and waiting for 'com.android.settings/.Settings'
+[38;5;108m[bd9880bc][0m[38;5;217m[AppiumDriver@ec69][0m New AndroidUiautomator2Driver session created successfully, session bd9880bc-12e3-4ca9-a216-86ee054862bf added to master session list
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[32m200[39m [90m5428 ms - 1088[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m1 ms - 111[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/timeouts[39m [90m{"implicit":60000}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/execute/sync[39m [90m{"script":"mobile: getSystemBars","args":[]}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/execute/sync [39m[32m200[39m [90m213 ms - 151[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/execute/sync[39m [90m{"script":"mobile: activateApp","args":[{"appId":"com.avinashproduct.todo","bundleId":"com.avinashproduct.todo"}]}[39m
+[38;5;108m[bd9880bc][0m[38;5;123m[BaseDriver][0m The following script arguments are not known and will be ignored: bundleId
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/execute/sync [39m[32m200[39m [90m228 ms - 14[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Replacing sessionId 468b0a05-738a-4a1c-a973-bbfbef0d90bd with bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source [39m[32m200[39m [90m1020 ms - 18332[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot [39m[32m200[39m [90m428 ms - 217716[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Replacing sessionId 468b0a05-738a-4a1c-a973-bbfbef0d90bd with bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source [39m[32m200[39m [90m867 ms - 18332[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot [39m[32m200[39m [90m506 ms - 217548[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Replacing sessionId 468b0a05-738a-4a1c-a973-bbfbef0d90bd with bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source [39m[32m200[39m [90m266 ms - 18332[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot [39m[32m200[39m [90m498 ms - 217548[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Replacing sessionId 468b0a05-738a-4a1c-a973-bbfbef0d90bd with bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source [39m[32m200[39m [90m151 ms - 18332[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot [39m[32m200[39m [90m456 ms - 217568[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Replacing sessionId 468b0a05-738a-4a1c-a973-bbfbef0d90bd with bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source [39m[32m200[39m [90m132 ms - 18332[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot [39m[32m200[39m [90m496 ms - 217620[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/window/rect[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/window/rect [39m[32m200[39m [90m19 ms - 50[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/elements[39m [90m{"value":"//*[@class = 'android.widget.TextView' and @resource-id = 'com.avinashproduct.todo:id/action_done' and (@text = '' or . = '')]","using":"xpath"}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/elements [39m[32m200[39m [90m930 ms - 139[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/element/00000000-0000-00a3-ffff-ffff00000072/rect[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Replacing sessionId 468b0a05-738a-4a1c-a973-bbfbef0d90bd with bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/element/00000000-0000-00a3-ffff-ffff00000072/rect [39m[32m200[39m [90m44 ms - 102[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/element/00000000-0000-00a3-ffff-ffff00000072/click[39m [90m{"id":"00000000-0000-00a3-ffff-ffff00000072"}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/element/00000000-0000-00a3-ffff-ffff00000072/click [39m[32m200[39m [90m881 ms - 14[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Replacing sessionId 468b0a05-738a-4a1c-a973-bbfbef0d90bd with bd9880bc-12e3-4ca9-a216-86ee054862bf
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source [39m[32m200[39m [90m236 ms - 18483[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot [39m[32m200[39m [90m493 ms - 234380[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/source [39m[33m400[39m [90m34 ms - 2478[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf/screenshot [39m[31m500[39m [90m3 ms - 1021[39m [90m[39m
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf[39m [90m{}[39m
+[38;5;108m[bd9880bc][0m[38;5;217m[AppiumDriver@ec69][0m Removing session bd9880bc-12e3-4ca9-a216-86ee054862bf from our master session list
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Did not get the confirmation of UiAutomator2 server session deletion. Original error: An unknown server-side error occurred while processing the command. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;108m[bd9880bc][0m[38;5;-134m[AndroidUiautomator2Driver@769e][0m Restoring hidden api policy to the device default configuration
+[38;5;108m[bd9880bc][0m[38;5;86m[HTTP][0m [37m<-- DELETE /wd/hub/session/bd9880bc-12e3-4ca9-a216-86ee054862bf [39m[32m200[39m [90m979 ms - 14[39m [90m[39m

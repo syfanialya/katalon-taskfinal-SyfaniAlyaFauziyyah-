@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>POS_Delete Task</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1c7085db-3365-4ee1-9120-b4d01ad8aa22</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>adf96aff-4891-43a0-9e81-f3a349fc9640</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>69599a81-99a5-480a-934b-f67f781cd860</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>db58d352-ef73-4e81-93d2-9d324f777a97</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Grocery'</defaultValue>
+      <description></description>
+      <id>adf96aff-4891-43a0-9e81-f3a349fc9640</id>
+      <masked>false</masked>
+      <name>title_task</name>
+   </variable>
+   <variable>
+      <defaultValue>'All Done'</defaultValue>
+      <description></description>
+      <id>69599a81-99a5-480a-934b-f67f781cd860</id>
+      <masked>false</masked>
+      <name>criteria_completed</name>
+   </variable>
+   <variable>
+      <defaultValue>'Shopping'</defaultValue>
+      <description></description>
+      <id>db58d352-ef73-4e81-93d2-9d324f777a97</id>
+      <masked>false</masked>
+      <name>category</name>
+   </variable>
+</TestCaseEntity>
